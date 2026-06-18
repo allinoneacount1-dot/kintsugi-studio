@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/contact/route": "app/api/contact/route.js",
+  "/contact/page": "app/contact/page.js",
+  "/journal/[slug]/page": "app/journal/[slug]/page.js",
+  "/journal/page": "app/journal/page.js",
+  "/process/page": "app/process/page.js",
+  "/api/subscribe/route": "app/api/subscribe/route.js",
+  "/page": "app/page.js",
+  "/philosophy/page": "app/philosophy/page.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/studio/page": "app/studio/page.js",
+  "/work/[slug]/page": "app/work/[slug]/page.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/api/health/route": "app/api/health/route.js"
+}
